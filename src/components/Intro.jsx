@@ -1,7 +1,7 @@
 function Intro() {
   return (
     <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-seccion md:grid-cols-2 md:px-8">
-      <div className="motion-safe:animate-bounce">
+      <div className="motion-safe:animate-entrada">
         <p className="mb-4 text-sm font-bold tracking-widest text-hinomaru uppercase dark:text-neon">
           Club de conduccion nocturna - Madrid
         </p>

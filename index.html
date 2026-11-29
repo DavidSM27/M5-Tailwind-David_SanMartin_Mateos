@@ -12,8 +12,14 @@
     />
     <title>JDM Night Club</title>
     <script>
-      // Arranca con el tema del sistema operativo; el botón de la web lo cambia después
-      if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark')
+      let tema = null
+      try {
+        tema = localStorage.getItem("tema")
+      } catch{
+        // ignorar
+      }
+      if (tema == "dark" || (!tema && matchMedia('(prefers-color-scheme: dark)').matches))
+        document.documentElement.classList.add("dark")
     </script>
   </head>
   <body>
